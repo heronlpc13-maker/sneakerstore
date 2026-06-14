@@ -1,0 +1,155 @@
+/* Tipografia esportiva e comercial */
+body {
+    font-family: 'Arial Black', 'Impact', sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navegação */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background-color: #6a0dad; /* Roxo */
+    padding: 10px;
+    border-radius: 10px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffcc00; /* Amarelo */
+}
+
+/* Banner */
+header.banner {
+    background: linear-gradient(135deg, #ff4500, #ffcc00, #6a0dad);
+    color: #fff;
+    text-align: center;
+    padding: 50px 20px;
+    border-radius: 15px;
+}
+
+/* Botões */
+button {
+    background-color: #ff4500; /* Laranja/Vermelho */
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #6a0dad; /* Roxo para contraste */
+    transform: scale(1.05);
+}
+
+/* Cards de produto */
+.card-produto {
+    background-color: #f9f9f9;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    margin: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.card-produto:hover {
+    background-color: #ffcc00; /* Amarelo para destaque */
+    transform: scale(1.05);
+}
+
+/* Formulários */
+form input {
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid #6a0dad;
+    font-size: 1em;
+}
+
+form button {
+    width: 95%;
+    margin: 10px auto;
+}
+
+/* Rodapé */
+footer {
+    background-color: #6a0dad;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Ajuste das imagens dos produtos */
+.card-produto img {
+    width: 180px;       /* largura fixa */
+    height: 120px;      /* altura fixa */
+    object-fit: cover;  /* mantém proporção cortando excesso */
+    border-radius: 10px;
+    margin-bottom: 10px;
+    transition: transform 0.3s;
+}
+
+.card-produto img:hover {
+    transform: scale(1.05); /* leve zoom ao passar o mouse */
+}
+
+/* Página do Carrinho */
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Título */
+main h1 {
+    color: #6a0dad; /* Roxo */
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+/* Lista de produtos no carrinho */
+#lista-carrinho div {
+    background-color: #fff;
+    border: 2px solid #ff4500; /* Laranja/Vermelho */
+    border-radius: 12px;
+    padding: 12px;
+    margin: 10px 0;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Interação ao passar o mouse */
+#lista-carrinho div:hover {
+    background-color: #ffcc00; /* Amarelo para destaque */
+    transform: scale(1.03);
+}
+
+/* Total */
+#total {
+    margin-top: 20px;
+    font-size: 1.5em;
+    color: #ff4500; /* Laranja

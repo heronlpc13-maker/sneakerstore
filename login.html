@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - SneakerStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="cadastro.html">Cadastro</a></li>
+            <li><a href="carrinho.html">Carrinho</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Login</h1>
+
+        <form id="login-form">
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Senha" required>
+            <button type="submit">Entrar</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2026 SneakerStore - Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        // Exemplo simples de validação
+        document.getElementById("login-form").addEventListener("submit", function(e) {
+            e.preventDefault();
+            const email = e.target.querySelector("input[type='email']").value;
+            const senha = e.target.querySelector("input[type='password']").value;
+
+            if(email && senha) {
+                alert("Login realizado com sucesso!");
+                window.location.href = "index.html"; // redireciona para a home
+            } else {
+                alert("Por favor, preencha todos os campos.");
+            }
+        });
+    </script>
+
+</body>
+</html>
+
+

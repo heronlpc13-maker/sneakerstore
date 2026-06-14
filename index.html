@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>SneakerStore</title>
+</head>
+<body>
+   
+    <nav>
+        <div class="Inicio">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="cadastro.html">Cadastro</a></li>
+                <li><a href="carrinho.html">Carrinho</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="banner">
+        <div class="texto-banner">
+            <h1>SneakerStore</h1>
+            <p>Os melhores tênis para quem vive estilo e performance.</p>
+            <button>Ver Produtos</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="produtos-destaque">
+            <h2>Produtos em Destaque</h2>
+
+            <div class="produtos">
+
+                <div class="card-produto">
+                    <img src="img/Puma.png" alt="Tênis Puma">
+                    <h3>Tênis de Basquete MB.05 Miami PUMA x FAST & FURIOUS</h3>
+                    <p>R$ 1.299,99</p>
+                    <button class="add-carrinho" 
+                            data-nome="Tênis de Basquete MB.05 Miami PUMA x FAST & FURIOUS" 
+                            data-preco="1299.99">Adicionar ao Carrinho</button>
+                </div>
+
+                <div class="card-produto">
+                    <img src="img/Nike.png" alt="Air Jordan 1">
+                    <h3>Air Jordan 1 Retro 'Chicago'</h3>
+                    <p>R$ 5.812,00</p>
+                    <button class="add-carrinho" 
+                            data-nome="Air Jordan 1 Retro 'Chicago'" 
+                            data-preco="5812.00">Adicionar ao Carrinho</button>
+                </div>
+
+                <div class="card-produto">
+                    <img src="img/Adidas.png" alt="Adidas Samba">
+                    <h3>Adidas Samba</h3>
+                    <p>R$ 759,00</p>
+                    <button class="add-carrinho" 
+                            data-nome="Adidas Samba" 
+                            data-preco="759.00">Adicionar ao Carrinho</button>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <section class="sobre-loja">
+        <h2>Sobre a SneakerStore</h2>
+        <p>
+            Trabalhamos com os modelos mais desejados do mercado,
+            oferecendo qualidade, estilo e autenticidade para nossos clientes.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 SneakerStore - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
